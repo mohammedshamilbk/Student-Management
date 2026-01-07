@@ -1,0 +1,11 @@
+
+-----------------------------------------
+Student Name: Mohammed Shamil
+Date of Birth: 11/09/2005
+Parent's Name: Mariyambi
+Place: bevinje
+School: Swamijis
+Roll No: 13
+Subject: Bio science
+Marks: 510/210
+-----------------------------------------
